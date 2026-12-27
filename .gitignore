@@ -1,0 +1,10 @@
+node_modules
+.next
+.env
+.env.local
+*.log
+*.tsbuildinfo
+web/AGENTS.md
+next-env.d.ts
+docs/RULES.md
+docs/VIVA.md

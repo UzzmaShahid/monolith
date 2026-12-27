@@ -1,0 +1,1301 @@
+{
+  "info": {
+    "name": "Monolith",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "url",
+      "value": "http://localhost:4000"
+    },
+    {
+      "key": "id",
+      "value": ""
+    },
+    {
+      "key": "project",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "POST /auth/signup",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/auth/signup",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"company\": \"My Company\",\n  \"name\": \"Me\",\n  \"email\": \"me@example.com\",\n  \"password\": \"password1\",\n  \"plan\": \"firm\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /auth/login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"owner@demo.monolith.test\",\n  \"password\": \"demo1234\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /auth/demo",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/auth/demo",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"role\": \"owner\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /auth/logout",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/auth/logout"
+      }
+    },
+    {
+      "name": "GET /auth/options",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/auth/options"
+      }
+    },
+    {
+      "name": "POST /auth/forgot",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/auth/forgot",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /auth/reset",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/auth/reset",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /invites/:token",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/invites/{{token}}"
+      }
+    },
+    {
+      "name": "POST /invites/:token",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/invites/{{token}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /me",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/me"
+      }
+    },
+    {
+      "name": "PATCH /me",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/me",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /me/password",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/me/password",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /me/socket",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/me/socket"
+      }
+    },
+    {
+      "name": "GET /me/notes",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/me/notes"
+      }
+    },
+    {
+      "name": "POST /me/notes/read",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/me/notes/read"
+      }
+    },
+    {
+      "name": "GET /admin",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/admin"
+      }
+    },
+    {
+      "name": "PATCH /admin/companies/:id",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/admin/companies/{{id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /admin/companies/:id/retry",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/admin/companies/{{id}}/retry",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /billing",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/billing"
+      }
+    },
+    {
+      "name": "POST /billing/plan",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/billing/plan",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /billing/cancel",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/billing/cancel",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /today",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/today"
+      }
+    },
+    {
+      "name": "GET /team",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/team"
+      }
+    },
+    {
+      "name": "POST /invites",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/invites",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Ali\",\n  \"email\": \"ali@example.com\",\n  \"role\": \"engineer\",\n  \"projects\": []\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "DELETE /invites/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/invites/{{id}}"
+      }
+    },
+    {
+      "name": "PATCH /team/:id",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/team/{{id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "PATCH /company",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/company",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /suppliers",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/suppliers"
+      }
+    },
+    {
+      "name": "POST /suppliers",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{url}}/api/suppliers",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Multan Glass\",\n  \"phone\": \"0300 1234567\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "PATCH /suppliers/:id",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": "{{url}}/api/suppliers/{{id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Multan Glass House\",\n  \"phone\": \"0300 1234567\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /history",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/history"
+      }
+    },
+    {
+      "name": "GET /history/verify",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/history/verify"
+      }
+    },
+    {
+      "name": "GET /projects",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects"
+      }
+    },
+    {
+      "name": "POST /projects",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"New tower\",\n  \"floors\": 3,\n  \"budget\": {\n    \"materials\": 1000000,\n    \"labour\": 500000,\n    \"subcontractors\": 300000,\n    \"equipment\": 100000\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /projects/:id",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects/{{id}}"
+      }
+    },
+    {
+      "name": "PATCH /projects/:id",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects/{{id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "PATCH /projects/:id/stages/:stageid",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects/{{id}}/stages/{{stageid}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /projects/:id/tasks",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects/{{id}}/tasks",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /projects/:id/logs",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects/{{id}}/logs",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /projects/:id/expenses",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects/{{id}}/expenses",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /projects/:id/documents",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects/{{id}}/documents",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Plan\",\n  \"file\": \"{{fileid}}\",\n  \"see\": \"office\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /projects/:id/updates",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects/{{id}}/updates",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /projects/:id/report.csv",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/projects/{{id}}/report.csv"
+      }
+    },
+    {
+      "name": "PATCH /tasks/:id",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/tasks/{{id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "DELETE /tasks/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "{{url}}/api/tasks/{{id}}"
+      }
+    },
+    {
+      "name": "POST /logs/:id/resolve",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/logs/{{id}}/resolve"
+      }
+    },
+    {
+      "name": "GET /orders",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders"
+      }
+    },
+    {
+      "name": "POST /orders",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"project\": \"{{project}}\",\n  \"item\": \"Bricks\",\n  \"unit\": \"pieces\",\n  \"qty\": 1000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /orders/:id",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders/{{id}}"
+      }
+    },
+    {
+      "name": "POST /orders/:id/check",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders/{{id}}/check",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"rate\": 18,\n  \"supplierName\": \"Ravi Bricks\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/approve",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders/{{id}}/approve",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"evenIfOver\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/reject",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders/{{id}}/reject",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"reason\": \"Not needed\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/count",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders/{{id}}/count",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"qty\": 1000,\n  \"photos\": []\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/bill",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders/{{id}}/bill",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"qty\": 1000,\n  \"rate\": 18\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/pay",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders/{{id}}/pay",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"rest\": \"wait\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/chase",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/orders/{{id}}/chase"
+      }
+    },
+    {
+      "name": "GET /claims",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/claims"
+      }
+    },
+    {
+      "name": "POST /claims",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/claims",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /claims/:id/:step",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/claims/{{id}}/{{step}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"evenIfOver\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /files",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/files"
+      }
+    },
+    {
+      "name": "GET /files/:id",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-client",
+            "value": "api"
+          }
+        ],
+        "url": "{{url}}/api/files/{{id}}"
+      }
+    },
+    {
+      "name": "POST /expenses/:id/:step",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{url}}/api/expenses/{{id}}/{{step}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "PUT /projects/:id/contracts",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": "{{url}}/api/projects/{{id}}/contracts",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /projects/:id/stages",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{url}}/api/projects/{{id}}/stages",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "DELETE /projects/:id/stages/:stageid",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "{{url}}/api/projects/{{id}}/stages/{{stageid}}"
+      }
+    },
+    {
+      "name": "PATCH /projects/:id/documents/:docid",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": "{{url}}/api/projects/{{id}}/documents/{{docid}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"see\": \"team\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "DELETE /projects/:id/documents/:docid",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "{{url}}/api/projects/{{id}}/documents/{{docid}}"
+      }
+    },
+    {
+      "name": "PATCH /orders/:id",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": "{{url}}/api/orders/{{id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/cancel",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{url}}/api/orders/{{id}}/cancel",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/fix-count",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{url}}/api/orders/{{id}}/fix-count",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/extra",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{url}}/api/orders/{{id}}/extra",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"keep\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/price",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{url}}/api/orders/{{id}}/price",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"rate\": 120,\n  \"reason\": \"Market went up\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /orders/:id/close",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{url}}/api/orders/{{id}}/close",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"reason\": \"No more stock\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
